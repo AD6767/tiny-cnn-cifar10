@@ -1,6 +1,23 @@
-notebooks/data/
-mlenv/
+# Python bytecode
 __pycache__/
-*.pyc
-*.ipynb_checkpoints
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+mlenv/
+env/
+*.env
+
+# Data folders (don't push large datasets)
+data/
+*.tar.gz
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# MacOS system files
 .DS_Store
+
+# Logs
+*.log
